@@ -30,12 +30,18 @@ This file serves as the single source of truth for understanding the project. It
 
 ```
 /
-├── src/              # Source code
-├── docs/             # PACT documentation
-│   ├── preparation/  # Research and requirements docs
-│   └── architecture/ # Architectural specifications
-├── agents/           # PACT agent definitions
-└── tests/            # Test files
+├── .claude/
+│   ├── agents/       # PACT agent definitions
+│   └── commands/     # Slash commands for PACT workflow
+├── docs/
+│   ├── preparation/  # PREPARE phase outputs
+│   ├── architecture/ # ARCHITECT phase outputs
+│   ├── testing/      # TEST phase outputs
+│   ├── fixes/        # Bug fix documentation
+│   ├── sessions/     # Session handoff summaries
+│   └── decisions/    # Architectural Decision Records (ADRs)
+├── src/              # Source code (project-specific)
+└── tests/            # Test files (project-specific)
 ```
 
 ---
